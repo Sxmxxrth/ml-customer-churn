@@ -1,0 +1,4 @@
+# Production settings for ml-customer-churn
+app_name: ml-customer-churn
+version: 1.0.0
+environment: production

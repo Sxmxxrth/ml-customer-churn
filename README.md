@@ -30,5 +30,32 @@ An interactive Machine Learning web application demonstrating how to effectively
 ## 🧠 Why SMOTE?
 In churn prediction, ~90% of customers stay. A naive model can achieve 90% accuracy simply by guessing "stay" every time. SMOTE generates synthetic data points for the minority class (churners) during training, ensuring the model actually learns the characteristics of a churning customer.
 
+
+
+## 📁 Production Directory Structure
+
+```text
+📁 ml-customer-churn/
+├── 📄 README.md
+├── 📄 app.py
+├── 📁 config/
+│   └── 📄 settings.yaml
+├── 📄 requirements.txt
+├── 📁 src/
+│   ├── 📄 __init__.py
+│   └── 📄 preprocess.py
+├── 📁 tests/
+│   ├── 📄 __init__.py
+│   └── 📄 test_smoke.py
+└── 📄 train.py
+```
+
+## 🧪 Running Automated Tests
+
+To run the automated production test suite, execute:
+
+```bash
+pytest tests/  # or python -m unittest discover -s tests
+```
 ## 📝 License
 MIT License
